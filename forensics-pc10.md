@@ -3,7 +3,7 @@ title: "PC10"
 category: "forensics"
 points: 150
 tag: "FIA"
-status: "in_progress"
+status: "done"
 date: "2026-12-25"
 tools: ["exiftool","git"]
 ---
