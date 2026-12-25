@@ -5,7 +5,7 @@ points: 150
 tag: "FIA"
 status: "in_progress"
 date: "2026-12-25"
-tools: ["exiftool","steghide","zsteg","git"]
+tools: ["exiftool","git"]
 ---
 
 # PC10 (Forensics · 100 pts)
@@ -65,4 +65,4 @@ Vậy flag là: ```FIA{Th1s_1s_1_th3_m4d1um_f0r3ns1cs_CTF_f0r_n3wbi3}```
 
 
 ## 5. Bài học rút ra
-- Ghi chú kỹ thuật hoặc công cụ mới học được từ bài này.
+- Rèn luyện kĩ năng nhìn giải mã, exiftool và git forencis
