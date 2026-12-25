@@ -4,7 +4,7 @@ category: "forensics"
 points: 150
 tag: "FIA"
 status: "done"
-date: "2026-12-25"
+date: "25/12/2026"
 tools: ["exiftool","git"]
 ---
 
