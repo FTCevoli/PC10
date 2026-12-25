@@ -48,13 +48,13 @@ f52e035b0035776a08687ddea74c22dffba23be4 448942c4fcb74ab2238faa6d4455bab361b2254
 Xem lại commit đầu tiên và nội dung của nó: 
 
 ```bash
-git -C "C:\Users\ADMIN\Desktop\CTF\PC010\PC10\srv\web_app" show <f52e035b0035776a08687ddea74c22dffba23be4>
+git -C "C:\Users\ADMIN\Desktop\CTF\PC010\PC10\srv\web_app" show f52e035b0035776a08687ddea74c22dffba23be4
 ```
 Kết quả: ```+Part 4/4: CTF}```
 Tạo được chuỗi, 
 ```FIA{Th1s_1s_1_th3_m4d1um_f0r3ns1cs_CTF}```, tuy nhiên khi nộp thì kết quả vẫn chưa đủ. Thử với git commit tiếp theo 
 ```bash
-git -C "C:\Users\ADMIN\Desktop\CTF\PC010\PC10\srv\web_app" show <448942c4fcb74ab2238faa6d4455bab361b22549>
+git -C "C:\Users\ADMIN\Desktop\CTF\PC010\PC10\srv\web_app" show 448942c4fcb74ab2238faa6d4455bab361b22549
 ```
 Kết quả: 
 ```text
